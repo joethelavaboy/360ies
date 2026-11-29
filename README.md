@@ -10,8 +10,6 @@ And put your .iso's or files there and you're set
 # Renaming
 In order for this to run you will need to rename your files so, here they are (Make sure its exactly like this)
 
-Minecraft = Minecraft.iso
-
 A kingdom For Keflings = akingdomforkeflings
 
 Bejeweled 2 = bejeweled2
@@ -25,6 +23,8 @@ Grand Theft Auto IV = GrandTheftAutoIV.iso
 Hexic HD = HexicHD
 
 Marble Blast Ultra = marbleblastultra
+
+Minecraft = Minecraft.iso
 
 Peggle = Peggle
 
